@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme Co. — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Acme Co.</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="team.html">Our Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="theme-controls">
+        <div class="theme-buttons" role="tablist" aria-label="Theme selector">
+          <button class="theme-button" data-theme="default" aria-pressed="false" title="Default"
+            aria-label="Default theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+            </svg>
+          </button>
+          <button class="theme-button" data-theme="dark" aria-pressed="false" title="Dark" aria-label="Dark theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button class="theme-button" data-theme="warm" aria-pressed="false" title="Warm" aria-label="Warm theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2v6" />
+              <path d="M12 16v6" />
+              <path d="M4.93 4.93l4.24 4.24" />
+              <path d="M14.83 14.83l4.24 4.24" />
+            </svg>
+          </button>
+          <button class="theme-button" data-theme="teal" aria-pressed="false" title="Teal" aria-label="Teal theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2C8 8 7 11 12 22c5-11 4-14 0-20z" />
+            </svg>
+          </button>
+          <button class="theme-button" data-theme="sunset" aria-pressed="false" title="Sunset"
+            aria-label="Sunset theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M3 18h18" />
+              <path d="M8 12a4 4 0 0 1 8 0" />
+            </svg>
+          </button>
+          <button class="theme-button" data-theme="lavender" aria-pressed="false" title="Lavender"
+            aria-label="Lavender theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="12" cy="8" r="3" />
+              <path d="M5 20c2-2 6-2 7-2s5 0 7 2" />
+            </svg>
+          </button>
+          <button class="theme-button" data-theme="forest" aria-pressed="false" title="Forest"
+            aria-label="Forest theme">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2l4 8h-8l4-8z" />
+              <path d="M4 18h16v2H4z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Build better. Faster.</h1>
+        <p>Professional services to help your business grow — strategy, design, and development.</p>
+        <a class="btn" href="contact.html">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="services container">
+      <h2>What We Do</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Strategy</h3>
+          <p>Align product and business goals with clear roadmaps.</p>
+        </div>
+        <div class="card">
+          <h3>Design</h3>
+          <p>User-focused interfaces and brand systems that scale.</p>
+        </div>
+        <div class="card">
+          <h3>Engineering</h3>
+          <p>Robust web apps, integrations, and automation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <h2>About Us</h2>
+      <p>Acme Co. is a small team of product builders helping companies ship great digital experiences.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Acme Co. — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/theme.js"></script>
+</body>
+
+</html>

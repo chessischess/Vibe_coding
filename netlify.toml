@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+  command = ""
+
+[context.production.environment]
+# Set any production env vars here, example:
+# SITE_NAME = "Acme Co."
