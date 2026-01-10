@@ -1,0 +1,17 @@
+{
+  "name": "vibe-chess",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive chess analysis website with FEN/PGN import-export, evaluation hints, and realistic piece animations.",
+  "scripts": {
+    "dev": "npx live-server --port=3000 .",
+    "start": "npx http-server -p 3000 ."
+  },
+  "keywords": [
+    "chess",
+    "analysis",
+    "game"
+  ],
+  "author": "",
+  "license": "MIT"
+}

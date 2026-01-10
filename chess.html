@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Analysis</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/chess.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">Vibe Chess</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chess.html" class="active">Analysis</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- Computer menu removed to restore original working state -->
+            </ul>
+        </div>
+    </nav>
+
+    <div class="chess-container">
+        <div class="chess-board-section">
+            <div class="chess-controls">
+                <button id="flipBtn" class="control-btn">🔄 Flip Board</button>
+                <button id="undoBtn" class="control-btn">↶ Undo Move</button>
+                <button id="resetBtn" class="control-btn">🔁 Reset Board</button>
+                <button id="evalBtn" class="control-btn">📊 Evaluate</button>
+                <button id="hintBtn" class="control-btn">💡 Hint</button>
+                <label for="pieceStyle"
+                    style="display:inline-flex;align-items:center;gap:.4rem;margin-left:.4rem;color:#fff;font-weight:600">Style
+                    <select id="pieceStyle"
+                        style="margin-left:.3rem;padding:.35rem;border-radius:6px;border:none;font-weight:600">
+                        <option value="unicode">Unicode</option>
+                        <option value="images">Images</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="analysis-controls"
+                style="margin-top:0.8rem;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;width:100%">
+                <input id="fenInput" placeholder="Paste FEN here"
+                    style="min-width:220px;padding:.5rem;border-radius:8px;border:1px solid #ccc" />
+                <button id="importFenBtn" class="control-btn" style="padding:.5rem 1rem;font-size:.95rem">Import
+                    FEN</button>
+                <button id="exportFenBtn" class="control-btn" style="padding:.5rem 1rem;font-size:.95rem">Export
+                    FEN</button>
+                <input id="pgnInput" placeholder="Paste PGN here"
+                    style="min-width:220px;padding:.5rem;border-radius:8px;border:1px solid #ccc" />
+                <button id="importPgnBtn" class="control-btn" style="padding:.5rem 1rem;font-size:.95rem">Import
+                    PGN</button>
+                <button id="exportPgnBtn" class="control-btn" style="padding:.5rem 1rem;font-size:.95rem">Export
+                    PGN</button>
+            </div>
+
+            <div id="chessboard" class="chessboard"></div>
+
+            <div id="evalTop" class="eval-badge eval-top" aria-hidden="true"></div>
+            <div id="evalBottom" class="eval-badge eval-bottom" aria-hidden="true"></div>
+
+            <div class="move-info">
+                <p>Move: <span id="moveCount">0</span></p>
+                <p>Turn: <span id="turnDisplay">White</span></p>
+            </div>
+        </div>
+
+        <div class="analysis-section">
+            <h2>Move History</h2>
+            <div id="moveHistory" class="move-history"></div>
+
+            <h2>Board Status</h2>
+            <div id="boardStatus" class="board-status">
+                <p>Ready to play</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+    <script src="js/chess.js"></script>
+</body>
+
+</html>
